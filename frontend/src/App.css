@@ -1,0 +1,81 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.input-group label, .input-group input, .input-group button {
+  margin: 10px;
+}
+
+input, button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  cursor: pointer;
+  background-color: #4CAF50; /* Changed to a green color for the button */
+  color: white; /* White text on the button for better visibility */
+  border: none;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 20px;
+  width: 80%;
+  color: black; /* Black text color for better contrast */
+}
+
+th, td {
+  border: 1px solid #ddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9; /* Lighter grey for even rows */
+}
+
+tr:nth-child(odd) {
+  background-color: #e8e8e8; /* Slightly darker grey for odd rows */
+}
+
+th {
+  background-color: #333333; /* Dark grey header that matches the theme */
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
